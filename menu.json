@@ -1,0 +1,113 @@
+{
+  "project": "今天吃什麼？",
+  "version": "1.0",
+  "meals": [
+    {
+      "id": 1,
+      "name": "紅燒牛肉麵",
+      "description": "湯頭濃郁、麵條吸飽湯汁，適合想吃熱呼呼的時候。",
+      "emoji": "🍜",
+      "categories": [
+        "all",
+        "comfort",
+        "noodle"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "日式咖哩飯",
+      "description": "濃郁咖哩配上熱騰騰白飯，簡單又滿足。",
+      "emoji": "🍛",
+      "categories": [
+        "all",
+        "comfort",
+        "rice"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "韓式石鍋拌飯",
+      "description": "鍋巴香氣加上蔬菜、肉片和辣醬。",
+      "emoji": "🥘",
+      "categories": [
+        "all",
+        "rice"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "越式牛肉河粉",
+      "description": "清甜湯頭、香草與米粉，清爽但有飽足感。",
+      "emoji": "🍲",
+      "categories": [
+        "all",
+        "light",
+        "noodle"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "香煎雞腿定食",
+      "description": "酥香雞腿搭配白飯和配菜，是穩穩不踩雷的選擇。",
+      "emoji": "🍱",
+      "categories": [
+        "all",
+        "rice"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "番茄海鮮義大利麵",
+      "description": "酸甜番茄醬汁搭配海鮮，替今天加一點儀式感。",
+      "emoji": "🍝",
+      "categories": [
+        "all",
+        "noodle",
+        "treat"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "舒肥雞肉沙拉",
+      "description": "清爽蔬菜加上嫩雞肉，想吃輕盈一點就選它。",
+      "emoji": "🥗",
+      "categories": [
+        "all",
+        "light"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "麻辣鍋",
+      "description": "香麻帶勁、配料自由，適合犒賞自己的日子。",
+      "emoji": "🍲",
+      "categories": [
+        "all",
+        "comfort",
+        "treat"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "日式炸豬排飯",
+      "description": "外酥內嫩的豬排配上白飯，今天的快樂很具體。",
+      "emoji": "🍛",
+      "categories": [
+        "all",
+        "rice",
+        "treat"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "鍋燒意麵",
+      "description": "熱湯、雞蛋和彈牙意麵，平凡卻很有幸福感。",
+      "emoji": "🍜",
+      "categories": [
+        "all",
+        "comfort",
+        "noodle"
+      ]
+    }
+  ]
+}
