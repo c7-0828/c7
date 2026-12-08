@@ -1,112 +1,100 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>今天要吃什麼？｜晚餐靈感研究所</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f3e9"><title>今天吃什麼？｜美食靈感研究所</title>
 <style>
-:root{--ink:#28251f;--muted:#777064;--cream:#fbf7ef;--paper:#fffdf8;--orange:#f27645;--yellow:#f4c95d;--green:#647b5b;--line:#e9e1d4}
-*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,"Noto Sans TC",sans-serif}
-header{padding:22px 7vw;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
-.logo{font-weight:900;letter-spacing:.04em}.logo span{color:var(--orange)}.date{font-size:13px;color:var(--muted)}
-main{max-width:1100px;margin:auto;padding:56px 7vw 72px}
-.eyebrow{color:var(--orange);font-weight:800;font-size:13px;letter-spacing:.15em}
-h1{font-size:clamp(42px,7vw,76px);line-height:1.08;letter-spacing:-.055em;margin:16px 0}
-h1 em{font-style:normal;color:var(--orange)}.intro{font-size:17px;color:var(--muted);line-height:1.8;max-width:540px}
-.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;margin-bottom:58px}
-.plate{min-height:330px;border-radius:28px;background:#f4dfbd;display:grid;place-items:center;position:relative;overflow:hidden}
-.plate:before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:#fff9ed;border:14px solid #fffdf8;box-shadow:0 14px 35px #a67c4c25}
-.food{position:relative;font-size:118px;filter:drop-shadow(0 12px 8px #79522a25);z-index:1;transform:rotate(-8deg)}
-.sticker{position:absolute;right:22px;top:22px;background:var(--yellow);padding:10px 15px;border-radius:999px;font-weight:800;font-size:12px;transform:rotate(7deg)}
-.panel{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 12px 35px #5e47200a}
-.panel h2{margin:0 0 8px;font-size:24px}.sub{color:var(--muted);font-size:14px;margin:0 0 22px}
-.filters{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:22px}
-.chip{border:1px solid var(--line);background:white;border-radius:99px;padding:9px 14px;cursor:pointer;color:var(--muted);font:inherit;font-size:13px;transition:.2s}
-.chip.active,.chip:hover{background:var(--ink);color:white;border-color:var(--ink)}
-.draw{width:100%;border:0;border-radius:15px;padding:17px;background:var(--orange);color:white;font-size:17px;font-weight:900;cursor:pointer;box-shadow:0 7px 0 #d45d34;transition:.15s}
-.draw:active{transform:translateY(4px);box-shadow:0 3px 0 #d45d34}
-.result{display:none;margin-top:22px;padding:20px;border-radius:17px;background:#f8efdf;border:1px dashed #e6cda9}
-.result.show{display:block;animation:pop .25s ease}.result small{color:var(--muted);font-weight:700}.result h3{font-size:30px;margin:8px 0}.result p{margin:0;color:var(--muted);font-size:14px}
-@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.section-head{display:flex;justify-content:space-between;align-items:end;margin:0 0 20px}.section-head h2{font-size:27px;margin:0}.section-head p{color:var(--muted);font-size:13px;margin:0}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:21px;min-height:170px}
-.card .emoji{font-size:30px}.card h3{margin:13px 0 5px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
-footer{padding:24px 7vw;text-align:center;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}
-@media(max-width:760px){header{padding:18px 6vw}.date{display:none}main{padding:38px 6vw 55px}.hero{grid-template-columns:1fr;gap:24px}.plate{min-height:240px}.food{font-size:95px}.cards{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:7px}}
-</style>
-</head>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800;900&display=swap');
+:root{--ink:#26251f;--muted:#827c70;--cream:#f8f3e9;--paper:#fffdf8;--orange:#ed7950;--orange2:#d95f39;--yellow:#f4ca68;--green:#657d5e;--line:#e9e1d4;--shadow:0 18px 50px #56452a12}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans","Noto Sans TC",sans-serif}button,input,select{font:inherit}button{cursor:pointer}
+.topbar{height:70px;padding:0 max(5vw,22px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#f8f3e9dd;position:sticky;top:0;z-index:10;backdrop-filter:blur(12px)}
+.brand{font-weight:900;font-size:18px;letter-spacing:-.04em}.brand b{color:var(--orange)}.top-right{font-size:12px;color:var(--muted)}
+.wrap{max-width:1160px;margin:auto;padding:46px 26px 80px}.hero{display:grid;grid-template-columns:1.02fr .98fr;gap:34px;align-items:center;margin-bottom:38px}
+.kicker{font-size:11px;font-weight:800;letter-spacing:.19em;color:var(--orange)}h1{font-size:clamp(42px,6vw,72px);line-height:1.08;letter-spacing:-.065em;margin:15px 0 17px}h1 span{color:var(--orange)}.lead{color:var(--muted);line-height:1.9;max-width:500px;font-size:15px}
+.hero-art{height:330px;border-radius:30px;background:linear-gradient(135deg,#f4d9ae,#f7e9cf);display:grid;place-items:center;position:relative;overflow:hidden}.hero-art:before{content:"";position:absolute;width:265px;height:265px;border-radius:50%;background:#fffaf0;border:13px solid #fffdf8;box-shadow:0 20px 45px #88613b22}.hero-food{z-index:1;font-size:120px;filter:drop-shadow(0 12px 8px #79522a25);transition:transform .35s}.hero-stamp{position:absolute;right:22px;top:22px;background:var(--yellow);border-radius:50%;width:88px;height:88px;display:grid;place-items:center;text-align:center;font-size:11px;font-weight:900;line-height:1.3;transform:rotate(9deg);z-index:2}
+.layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(270px,.8fr);gap:20px;align-items:start}.panel{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:25px;box-shadow:var(--shadow)}.panel h2{font-size:21px;margin:0 0 6px;letter-spacing:-.03em}.muted{font-size:13px;color:var(--muted);line-height:1.7;margin:0 0 20px}
+.filter-label{display:block;font-size:12px;font-weight:800;margin:17px 0 9px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{border:1px solid var(--line);background:white;color:var(--muted);padding:8px 13px;border-radius:999px;font-size:12px;transition:.2s}.chip:hover,.chip.active{background:var(--ink);color:white;border-color:var(--ink)}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field label{display:block;font-size:11px;color:var(--muted);margin:0 0 7px}.field select,.field input{width:100%;border:1px solid var(--line);background:#fff;border-radius:11px;padding:11px;color:var(--ink);outline:none}.field select:focus,.field input:focus{border-color:var(--orange)}
+.search{width:100%;border:1px solid var(--line);background:#fff;border-radius:11px;padding:12px 14px;outline:none}.search:focus{border-color:var(--orange)}
+.primary{width:100%;border:0;border-radius:14px;background:var(--orange);color:white;padding:16px 18px;font-size:15px;font-weight:900;box-shadow:0 5px 0 var(--orange2);transition:.15s;margin-top:21px}.primary:active{transform:translateY(3px);box-shadow:0 2px 0 var(--orange2)}.secondary{border:1px solid var(--line);border-radius:11px;background:white;color:var(--ink);padding:9px 12px;font-size:12px;font-weight:700}.result{display:none;margin-top:19px;padding:20px;border-radius:18px;background:#fbf0df;border:1px dashed #e4c69c}.result.show{display:block;animation:rise .3s ease}@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.result-top{display:flex;align-items:center;justify-content:space-between}.result small{color:var(--muted);font-weight:700}.result-emoji{font-size:46px;margin:12px 0 2px}.result h3{font-size:28px;margin:4px 0 7px}.result p{color:var(--muted);font-size:13px;line-height:1.7;margin:0}.meta{display:flex;gap:8px;flex-wrap:wrap;margin:13px 0}.pill{font-size:11px;border-radius:99px;background:#fff8ed;padding:6px 9px;color:#80694d}.result-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.side-stack{display:grid;gap:16px}.side-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px}.side-title h3{font-size:16px;margin:0}.count{font-size:11px;color:var(--muted)}.mini-list{display:grid;gap:9px}.mini-item{display:flex;gap:10px;align-items:center;padding:9px;border-radius:12px;background:#faf6ee}.mini-emoji{font-size:25px}.mini-name{font-size:12px;font-weight:800}.mini-meta{font-size:10px;color:var(--muted);margin-top:3px}.mini-empty{font-size:12px;color:var(--muted);padding:12px 0}
+.section{margin-top:45px}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:17px}.section-head h2{font-size:25px;margin:0;letter-spacing:-.04em}.section-head p{font-size:12px;color:var(--muted);margin:0}.food-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.food-card{border:1px solid var(--line);background:var(--paper);border-radius:19px;padding:17px;transition:.2s;box-shadow:0 7px 22px #56452a08}.food-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.food-card-top{display:flex;justify-content:space-between;align-items:center}.food-icon{font-size:30px}.heart{border:0;background:transparent;font-size:20px;color:#b9b0a2;padding:3px}.heart.saved{color:#e66e63}.food-card h3{font-size:15px;margin:12px 0 5px}.food-card p{font-size:11px;line-height:1.65;color:var(--muted);min-height:36px;margin:0}.card-foot{display:flex;justify-content:space-between;align-items:center;margin-top:13px;font-size:11px;color:var(--muted)}.tag{background:#f6eee1;padding:5px 8px;border-radius:99px}
+.no-results{grid-column:1/-1;text-align:center;color:var(--muted);padding:30px;background:#fffdf8;border-radius:16px}
+footer{text-align:center;padding:26px;border-top:1px solid var(--line);color:var(--muted);font-size:11px}
+.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:var(--ink);color:white;border-radius:99px;padding:11px 17px;font-size:12px;opacity:0;pointer-events:none;transition:.25s;z-index:20}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:800px){.wrap{padding:32px 18px 60px}.hero{grid-template-columns:1fr;gap:20px}.hero-art{height:245px}.hero-art:before{width:205px;height:205px}.hero-food{font-size:95px}.layout{grid-template-columns:1fr}.side-stack{grid-template-columns:1fr 1fr}.food-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:500px){.topbar{height:60px}.top-right{display:none}.side-stack{grid-template-columns:1fr}.food-grid{grid-template-columns:1fr 1fr}.panel{padding:19px}.controls{grid-template-columns:1fr 1fr}.food-card{padding:13px}.food-card p{min-height:52px}}
+</style></head>
 <body>
-<header><div class="logo">今天吃<span>什麼</span>？</div><div class="date" id="today"></div></header>
-<main>
-<section class="hero">
-  <div>
-    <div class="eyebrow">THE DAILY FOOD DECIDER · NO. 001</div>
-    <h1>別再問了。<br>今天就吃<em>這個！</em></h1>
-    <p class="intro">選擇困難症的美食救援站。想吃熱呼呼的、清爽一點的，還是來點罪惡感？交給命運幫你決定。</p>
-  </div>
-  <div class="plate"><div class="sticker">GOOD FOOD, GOOD MOOD</div><div class="food" id="heroFood">🍜</div></div>
-</section>
-
+<header class="topbar"><div class="brand">今天吃<b>什麼</b>？</div><div class="top-right" id="today"></div></header>
+<main class="wrap">
+<section class="hero"><div><div class="kicker">THE DAILY FOOD DECIDER · VOL. 02</div><h1>今天的好心情，<br>從吃對<span>一餐</span>開始。</h1><p class="lead">選擇障礙先休息一下。挑個心情、設定預算，讓今天的美食靈感研究所幫你找到下一餐。</p></div><div class="hero-art"><div class="hero-stamp">GOOD<br>FOOD<br>GOOD MOOD</div><div class="hero-food" id="heroFood">🍜</div></div></section>
+<div class="layout">
 <section class="panel">
-  <h2>把選擇權交給我</h2>
-  <p class="sub">先選今天的心情，再按下抽選按鈕。</p>
-  <div class="filters" id="filters">
-    <button class="chip active" data-type="all">隨便都好</button>
-    <button class="chip" data-type="comfort">想吃熱熱的</button>
-    <button class="chip" data-type="light">清爽無負擔</button>
-    <button class="chip" data-type="rice">今天想吃飯</button>
-    <button class="chip" data-type="noodle">麵食控</button>
-    <button class="chip" data-type="treat">犒賞自己</button>
-  </div>
-  <button class="draw" id="draw">🎲　幫我決定今天吃什麼</button>
-  <div class="result" id="result" aria-live="polite">
-    <small>命運今天替你安排的是</small>
-    <h3 id="mealName">日式咖哩飯</h3>
-    <p id="mealDesc">濃郁咖哩配上熱騰騰白飯，今天就好好吃一頓。</p>
-  </div>
+<h2>讓命運決定今天吃什麼</h2><p class="muted">可以依照口味、預算和用餐時間縮小範圍，也可以完全交給隨機抽選。</p>
+<label class="filter-label">今天想吃哪一種？</label><div class="chips" id="categoryChips">
+<button class="chip active" data-category="all">✨ 不限</button><button class="chip" data-category="comfort">🍲 熱呼呼</button><button class="chip" data-category="light">🥗 清爽派</button><button class="chip" data-category="rice">🍚 飯食控</button><button class="chip" data-category="noodle">🍜 麵食控</button><button class="chip" data-category="treat">🎉 犒賞自己</button>
+</div>
+<div class="controls" style="margin-top:19px">
+<div class="field"><label for="budget">每人預算上限</label><select id="budget"><option value="9999">不限預算</option><option value="150">NT$150 以下</option><option value="200">NT$200 以下</option><option value="250">NT$250 以下</option><option value="300">NT$300 以下</option></select></div>
+<div class="field"><label for="time">希望準備時間</label><select id="time"><option value="999">不限時間</option><option value="10">10 分鐘內</option><option value="15">15 分鐘內</option><option value="20">20 分鐘內</option><option value="30">30 分鐘內</option></select></div>
+<div class="field"><label for="diet">飲食偏好</label><select id="diet"><option value="all">不限制</option><option value="vegetarian">蔬食</option><option value="chicken">雞肉</option><option value="seafood">海鮮</option><option value="beef">牛肉</option><option value="pork">豬肉</option></select></div>
+<div class="field"><label for="repeat">抽選方式</label><select id="repeat"><option value="avoid">盡量不重複</option><option value="allow">可以重複</option></select></div>
+</div>
+<label class="filter-label" for="search">想找特定餐點？</label><input class="search" id="search" placeholder="搜尋名稱或關鍵字，例如：海鮮、日式…">
+<button class="primary" id="draw">🎲　幫我決定今天吃什麼！</button>
+<div class="result" id="result" aria-live="polite"><div class="result-top"><small>✨ 命運今天替你安排的是</small><small id="resultNumber"></small></div><div class="result-emoji" id="resultEmoji">🍛</div><h3 id="resultName">日式咖哩飯</h3><p id="resultDesc"></p><div class="meta" id="resultMeta"></div><div class="result-actions"><button class="secondary" id="saveResult">♡ 收藏這道</button><button class="secondary" id="copyResult">複製餐點資訊</button><button class="secondary" id="again">再抽一次 ↻</button></div></div>
 </section>
-
-<section style="margin-top:58px">
-  <div class="section-head"><h2>今日靈感清單</h2><p>三種心情，三種美味方向。</p></div>
-  <div class="cards">
-    <article class="card"><div class="emoji">🍲</div><h3>暖心療癒派</h3><p>牛肉麵、麻辣燙、鍋燒意麵。適合需要被熱湯安慰的一天。</p></article>
-    <article class="card"><div class="emoji">🥗</div><h3>清爽平衡派</h3><p>雞肉沙拉、越式河粉、日式定食。吃得舒服，下午也有精神。</p></article>
-    <article class="card"><div class="emoji">🍛</div><h3>快樂飽足派</h3><p>咖哩飯、丼飯、炸雞便當。今天辛苦了，值得好好補充能量。</p></article>
-  </div>
-</section>
-</main>
-<footer>Made for hungry people. © 今天吃什麼？</footer>
+<aside class="side-stack">
+<div class="panel"><div class="side-title"><h3>♡ 我的收藏</h3><span class="count" id="favCount">0 道</span></div><div class="mini-list" id="favorites"><div class="mini-empty">還沒有收藏，看到喜歡的餐點就按愛心吧！</div></div></div>
+<div class="panel"><div class="side-title"><h3>🕘 最近抽過</h3><button class="secondary" id="clearHistory">清除</button></div><div class="mini-list" id="history"><div class="mini-empty">抽選紀錄會出現在這裡。</div></div></div>
+</aside></div>
+<section class="section"><div class="section-head"><div><h2>美食靈感清單</h2><p style="margin-top:6px">所有餐點都可以收藏，也能直接從清單抽選。</p></div><span class="count" id="shownCount"></span></div><div class="food-grid" id="foodGrid"></div></section>
+</main><footer>吃什麼不必煩惱，讓每一餐都多一點期待。 · 今天吃什麼？ v2.0</footer><div class="toast" id="toast"></div>
 <script>
-const meals=[
-{name:"紅燒牛肉麵",desc:"湯頭濃郁、麵條吸飽湯汁，適合想吃點熱呼呼的時候。",type:["all","comfort","noodle"],emoji:"🍜"},
-{name:"日式咖哩飯",desc:"濃郁咖哩配上熱騰騰白飯，簡單又滿足。",type:["all","comfort","rice"],emoji:"🍛"},
-{name:"韓式石鍋拌飯",desc:"鍋巴香氣加上蔬菜、肉片和辣醬，每一口都很有層次。",type:["all","rice"],emoji:"🥘"},
-{name:"越式牛肉河粉",desc:"清甜湯頭、香草與米粉，清爽但很有飽足感。",type:["all","light","noodle"],emoji:"🍲"},
-{name:"香煎雞腿定食",desc:"酥香雞腿搭配白飯和配菜，是穩穩不踩雷的選擇。",type:["all","rice"],emoji:"🍱"},
-{name:"番茄海鮮義大利麵",desc:"酸甜番茄醬汁搭配海鮮，替今天加一點小小儀式感。",type:["all","noodle","treat"],emoji:"🍝"},
-{name:"舒肥雞肉沙拉",desc:"清爽蔬菜加上嫩雞肉，想吃輕盈一點就選它。",type:["all","light"],emoji:"🥗"},
-{name:"麻辣鍋",desc:"香麻帶勁、配料自由，適合想要大大犒賞自己的日子。",type:["all","comfort","treat"],emoji:"🍲"},
-{name:"日式炸豬排飯",desc:"外酥內嫩的豬排配上白飯，今天的快樂很具體。",type:["all","rice","treat"],emoji:"🍛"},
-{name:"鍋燒意麵",desc:"熱湯、雞蛋和彈牙意麵，平凡卻很有幸福感。",type:["all","comfort","noodle"],emoji:"🍜"}
-];
-let selected="all";
-document.querySelectorAll(".chip").forEach(btn=>btn.addEventListener("click",()=>{
- document.querySelectorAll(".chip").forEach(b=>b.classList.remove("active"));
- btn.classList.add("active");selected=btn.dataset.type;
-}));
-document.getElementById("draw").addEventListener("click",()=>{
- const options=meals.filter(m=>m.type.includes(selected));
- const meal=options[Math.floor(Math.random()*options.length)];
- document.getElementById("mealName").textContent=meal.name;
- document.getElementById("mealDesc").textContent=meal.desc;
- document.getElementById("heroFood").textContent=meal.emoji;
- document.getElementById("result").classList.remove("show");
- void document.getElementById("result").offsetWidth;
- document.getElementById("result").classList.add("show");
-});
-const now=new Date();
-document.getElementById("today").textContent=now.toLocaleDateString("zh-TW",{year:"numeric",month:"long",day:"numeric",weekday:"long"});
-</script>
-</body>
-</html>
+const meals = [{"id": 1, "name": "紅燒牛肉麵", "description": "慢燉牛肉與濃郁湯頭，配上Q彈麵條，暖胃又滿足。", "emoji": "🍜", "categories": ["comfort", "noodle"], "price": 180, "minutes": 15, "diet": ["beef"], "tags": ["熱湯", "台式", "人氣"]}, {"id": 2, "name": "日式咖哩飯", "description": "香濃咖哩醬汁包裹白飯，溫柔又有飽足感。", "emoji": "🍛", "categories": ["comfort", "rice"], "price": 150, "minutes": 15, "diet": ["meat"], "tags": ["日式", "濃郁", "經典"]}, {"id": 3, "name": "韓式石鍋拌飯", "description": "蔬菜、肉片、半熟蛋與辣醬拌在一起，每口都有層次。", "emoji": "🥘", "categories": ["rice"], "price": 190, "minutes": 20, "diet": ["meat"], "tags": ["韓式", "蔬菜", "微辣"]}, {"id": 4, "name": "越式牛肉河粉", "description": "清甜湯頭搭配香草與米粉，清爽但不空虛。", "emoji": "🍲", "categories": ["light", "noodle"], "price": 160, "minutes": 15, "diet": ["beef"], "tags": ["清爽", "越式", "熱湯"]}, {"id": 5, "name": "香煎雞腿定食", "description": "外皮煎得金黃酥香，搭配白飯與季節配菜。", "emoji": "🍱", "categories": ["rice"], "price": 200, "minutes": 20, "diet": ["chicken"], "tags": ["日式", "均衡", "定食"]}, {"id": 6, "name": "番茄海鮮義大利麵", "description": "酸甜番茄醬汁融合海鮮鮮味，替今天加點儀式感。", "emoji": "🍝", "categories": ["noodle", "treat"], "price": 220, "minutes": 25, "diet": ["seafood"], "tags": ["義式", "海鮮", "酸甜"]}, {"id": 7, "name": "舒肥雞肉沙拉", "description": "嫩雞肉搭配新鮮生菜與清爽醬汁，輕盈無負擔。", "emoji": "🥗", "categories": ["light"], "price": 170, "minutes": 10, "diet": ["chicken"], "tags": ["低負擔", "蔬菜", "清爽"]}, {"id": 8, "name": "麻辣鍋", "description": "香麻湯底與豐富配料，適合想要大大犒賞自己的日子。", "emoji": "🍲", "categories": ["comfort", "treat"], "price": 320, "minutes": 35, "diet": ["meat"], "tags": ["麻辣", "聚餐", "鍋物"]}, {"id": 9, "name": "日式炸豬排飯", "description": "外酥內嫩的豬排配上熱騰騰白飯，快樂很具體。", "emoji": "🍛", "categories": ["rice", "treat"], "price": 210, "minutes": 20, "diet": ["pork"], "tags": ["炸物", "日式", "酥脆"]}, {"id": 10, "name": "鍋燒意麵", "description": "熱湯、雞蛋和彈牙意麵，簡單卻很有幸福感。", "emoji": "🍜", "categories": ["comfort", "noodle"], "price": 130, "minutes": 15, "diet": ["seafood"], "tags": ["台式", "熱湯", "平價"]}, {"id": 11, "name": "蔥油雞肉飯", "description": "鹹香蔥油淋上嫩雞與白飯，快速又滿足。", "emoji": "🍚", "categories": ["rice"], "price": 110, "minutes": 10, "diet": ["chicken"], "tags": ["台式", "平價", "快速"]}, {"id": 12, "name": "豆腐蔬菜鍋", "description": "豆腐與多種蔬菜在清爽湯底中煮熟，暖心也清爽。", "emoji": "🥬", "categories": ["comfort", "light"], "price": 180, "minutes": 25, "diet": ["vegetarian"], "tags": ["蔬食", "清爽", "鍋物"]}, {"id": 13, "name": "酪梨雞肉三明治", "description": "酪梨、雞肉與全麥吐司，適合想簡單吃的一餐。", "emoji": "🥪", "categories": ["light"], "price": 150, "minutes": 8, "diet": ["chicken"], "tags": ["早午餐", "快速", "清爽"]}, {"id": 14, "name": "照燒鮭魚丼", "description": "鹹甜照燒醬搭配香煎鮭魚與白飯，鮮味十足。", "emoji": "🍣", "categories": ["rice", "treat"], "price": 260, "minutes": 20, "diet": ["seafood"], "tags": ["日式", "海鮮", "丼飯"]}, {"id": 15, "name": "蒜香蛤蜊義大利麵", "description": "蒜香、蛤蜊鮮味與麵條完美結合，清爽不厚重。", "emoji": "🍝", "categories": ["noodle", "light"], "price": 200, "minutes": 20, "diet": ["seafood"], "tags": ["義式", "海鮮", "蒜香"]}, {"id": 16, "name": "酥炸雞排", "description": "外皮酥脆、肉汁飽滿，想吃點罪惡美食就選它。", "emoji": "🍗", "categories": ["treat"], "price": 100, "minutes": 8, "diet": ["chicken"], "tags": ["台式", "炸物", "小吃"]}, {"id": 17, "name": "日式蕎麥冷麵", "description": "冰涼蕎麥麵搭配清爽沾醬，炎熱天氣的好選擇。", "emoji": "🥢", "categories": ["light", "noodle"], "price": 160, "minutes": 12, "diet": ["vegetarian"], "tags": ["日式", "冷食", "清爽"]}, {"id": 18, "name": "香菇炊飯套餐", "description": "香菇與米飯蒸出自然香氣，搭配小菜剛剛好。", "emoji": "🍚", "categories": ["rice", "light"], "price": 170, "minutes": 25, "diet": ["vegetarian"], "tags": ["蔬食", "日式", "清淡"]}];
+const $=id=>document.getElementById(id);
+let category="all", current=null, lastPool=[];
+const read=(key)=>{try{return JSON.parse(localStorage.getItem(key)||"[]")}catch{return []}};
+const write=(key,value)=>localStorage.setItem(key,JSON.stringify(value));
+let favorites=read("foodFavorites"), history=read("foodHistory");
+const money=n=>"NT$"+n;
+function toast(msg){$("toast").textContent=msg;$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),1900)}
+function filtered(){
+ const max=+$("budget").value, mins=+$("time").value, diet=$("diet").value, q=$("search").value.trim().toLowerCase();
+ return meals.filter(m=>(category==="all"||m.categories.includes(category))&&m.price<=max&&m.minutes<=mins&&(diet==="all"||m.diet.includes(diet))&&(!q||(m.name+m.description+m.tags.join("")).toLowerCase().includes(q)));
+}
+function renderGrid(){
+ const list=filtered();$("shownCount").textContent=`顯示 ${list.length} / ${meals.length} 道`;
+ $("foodGrid").innerHTML=list.length?list.map(m=>`<article class="food-card"><div class="food-card-top"><span class="food-icon">${m.emoji}</span><button class="heart ${favorites.includes(m.id)?"saved":""}" data-fav="${m.id}" aria-label="收藏">${favorites.includes(m.id)?"♥":"♡"}</button></div><h3>${m.name}</h3><p>${m.description}</p><div class="card-foot"><span>${money(m.price)} · ${m.minutes} 分鐘</span><span class="tag">${m.tags[0]}</span></div></article>`).join(""):'<div class="no-results">找不到符合條件的餐點，試著放寬預算或篩選條件吧！</div>';
+}
+function renderSide(){
+ $("favCount").textContent=`${favorites.length} 道`;
+ const favs=meals.filter(m=>favorites.includes(m.id));
+ $("favorites").innerHTML=favs.length?favs.map(m=>`<div class="mini-item"><span class="mini-emoji">${m.emoji}</span><div><div class="mini-name">${m.name}</div><div class="mini-meta">${money(m.price)} · ${m.minutes} 分鐘</div></div></div>`).join(""):'<div class="mini-empty">還沒有收藏，看到喜歡的餐點就按愛心吧！</div>';
+ const recent=history.slice(0,4).map(id=>meals.find(m=>m.id===id)).filter(Boolean);
+ $("history").innerHTML=recent.length?recent.map(m=>`<div class="mini-item"><span class="mini-emoji">${m.emoji}</span><div><div class="mini-name">${m.name}</div><div class="mini-meta">${money(m.price)}</div></div></div>`).join(""):'<div class="mini-empty">抽選紀錄會出現在這裡。</div>';
+}
+function toggleFav(id){favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];write("foodFavorites",favorites);renderGrid();renderSide();if(current?.id===id)updateSaveButton()}
+function updateSaveButton(){if(current)$("saveResult").textContent=favorites.includes(current.id)?"♥ 已收藏":"♡ 收藏這道"}
+function draw(){
+ let pool=filtered();
+ if(!pool.length){toast("目前沒有符合條件的餐點，調整一下篩選吧！");return}
+ if($("repeat").value==="avoid"&&pool.length>1){const candidates=pool.filter(m=>!history.includes(m.id));if(candidates.length)pool=candidates}
+ lastPool=pool;const pick=pool[Math.floor(Math.random()*pool.length)];current=pick;
+ $("heroFood").textContent=pick.emoji;$("heroFood").style.transform="rotate(-9deg) scale(1.08)";setTimeout(()=>$("heroFood").style.transform="",350);
+ $("resultEmoji").textContent=pick.emoji;$("resultName").textContent=pick.name;$("resultDesc").textContent=pick.description;
+ $("resultNumber").textContent=`${money(pick.price)} · 約 ${pick.minutes} 分鐘`;
+ $("resultMeta").innerHTML=[...pick.tags.map(t=>`<span class="pill">#${t}</span>`),...pick.diet.map(t=>`<span class="pill">${({vegetarian:"蔬食",chicken:"雞肉",seafood:"海鮮",beef:"牛肉",pork:"豬肉",meat:"肉類"})[t]||t}</span>`)].join("");
+ $("result").classList.add("show");history=[pick.id,...history.filter(x=>x!==pick.id)].slice(0,12);write("foodHistory",history);updateSaveButton();renderSide();$("result").scrollIntoView({behavior:"smooth",block:"nearest"});
+}
+document.querySelectorAll("[data-category]").forEach(b=>b.addEventListener("click",()=>{category=b.dataset.category;document.querySelectorAll("[data-category]").forEach(x=>x.classList.toggle("active",x===b));renderGrid()}));
+["budget","time","diet","search"].forEach(id=>$(id).addEventListener(id==="search"?"input":"change",renderGrid));
+$("draw").onclick=draw;$("again").onclick=draw;
+$("saveResult").onclick=()=>{if(current){toggleFav(current.id);toast(favorites.includes(current.id)?"已加入收藏":"已取消收藏")}};
+$("copyResult").onclick=async()=>{if(!current)return;const t=`${current.emoji} ${current.name}\n${current.description}\n價格：約 ${money(current.price)}\n時間：約 ${current.minutes} 分鐘`;try{await navigator.clipboard.writeText(t);toast("餐點資訊已複製！")}catch{toast("目前瀏覽器不支援複製")}};
+$("clearHistory").onclick=()=>{history=[];write("foodHistory",history);renderSide();toast("已清除抽選紀錄")};
+$("foodGrid").addEventListener("click",e=>{const b=e.target.closest("[data-fav]");if(b)toggleFav(+b.dataset.fav)});
+$("today").textContent=new Date().toLocaleDateString("zh-TW",{year:"numeric",month:"long",day:"numeric",weekday:"long"});
+renderGrid();renderSide();
+</script></body></html>

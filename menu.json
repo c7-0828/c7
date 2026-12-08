@@ -1,112 +1,360 @@
 {
   "project": "今天吃什麼？",
-  "version": "1.0",
+  "version": "2.0",
+  "currency": "TWD",
   "meals": [
     {
       "id": 1,
       "name": "紅燒牛肉麵",
-      "description": "湯頭濃郁、麵條吸飽湯汁，適合想吃熱呼呼的時候。",
+      "description": "慢燉牛肉與濃郁湯頭，配上Q彈麵條，暖胃又滿足。",
       "emoji": "🍜",
       "categories": [
-        "all",
         "comfort",
         "noodle"
+      ],
+      "price": 180,
+      "minutes": 15,
+      "diet": [
+        "beef"
+      ],
+      "tags": [
+        "熱湯",
+        "台式",
+        "人氣"
       ]
     },
     {
       "id": 2,
       "name": "日式咖哩飯",
-      "description": "濃郁咖哩配上熱騰騰白飯，簡單又滿足。",
+      "description": "香濃咖哩醬汁包裹白飯，溫柔又有飽足感。",
       "emoji": "🍛",
       "categories": [
-        "all",
         "comfort",
         "rice"
+      ],
+      "price": 150,
+      "minutes": 15,
+      "diet": [
+        "meat"
+      ],
+      "tags": [
+        "日式",
+        "濃郁",
+        "經典"
       ]
     },
     {
       "id": 3,
       "name": "韓式石鍋拌飯",
-      "description": "鍋巴香氣加上蔬菜、肉片和辣醬。",
+      "description": "蔬菜、肉片、半熟蛋與辣醬拌在一起，每口都有層次。",
       "emoji": "🥘",
       "categories": [
-        "all",
         "rice"
+      ],
+      "price": 190,
+      "minutes": 20,
+      "diet": [
+        "meat"
+      ],
+      "tags": [
+        "韓式",
+        "蔬菜",
+        "微辣"
       ]
     },
     {
       "id": 4,
       "name": "越式牛肉河粉",
-      "description": "清甜湯頭、香草與米粉，清爽但有飽足感。",
+      "description": "清甜湯頭搭配香草與米粉，清爽但不空虛。",
       "emoji": "🍲",
       "categories": [
-        "all",
         "light",
         "noodle"
+      ],
+      "price": 160,
+      "minutes": 15,
+      "diet": [
+        "beef"
+      ],
+      "tags": [
+        "清爽",
+        "越式",
+        "熱湯"
       ]
     },
     {
       "id": 5,
       "name": "香煎雞腿定食",
-      "description": "酥香雞腿搭配白飯和配菜，是穩穩不踩雷的選擇。",
+      "description": "外皮煎得金黃酥香，搭配白飯與季節配菜。",
       "emoji": "🍱",
       "categories": [
-        "all",
         "rice"
+      ],
+      "price": 200,
+      "minutes": 20,
+      "diet": [
+        "chicken"
+      ],
+      "tags": [
+        "日式",
+        "均衡",
+        "定食"
       ]
     },
     {
       "id": 6,
       "name": "番茄海鮮義大利麵",
-      "description": "酸甜番茄醬汁搭配海鮮，替今天加一點儀式感。",
+      "description": "酸甜番茄醬汁融合海鮮鮮味，替今天加點儀式感。",
       "emoji": "🍝",
       "categories": [
-        "all",
         "noodle",
         "treat"
+      ],
+      "price": 220,
+      "minutes": 25,
+      "diet": [
+        "seafood"
+      ],
+      "tags": [
+        "義式",
+        "海鮮",
+        "酸甜"
       ]
     },
     {
       "id": 7,
       "name": "舒肥雞肉沙拉",
-      "description": "清爽蔬菜加上嫩雞肉，想吃輕盈一點就選它。",
+      "description": "嫩雞肉搭配新鮮生菜與清爽醬汁，輕盈無負擔。",
       "emoji": "🥗",
       "categories": [
-        "all",
         "light"
+      ],
+      "price": 170,
+      "minutes": 10,
+      "diet": [
+        "chicken"
+      ],
+      "tags": [
+        "低負擔",
+        "蔬菜",
+        "清爽"
       ]
     },
     {
       "id": 8,
       "name": "麻辣鍋",
-      "description": "香麻帶勁、配料自由，適合犒賞自己的日子。",
+      "description": "香麻湯底與豐富配料，適合想要大大犒賞自己的日子。",
       "emoji": "🍲",
       "categories": [
-        "all",
         "comfort",
         "treat"
+      ],
+      "price": 320,
+      "minutes": 35,
+      "diet": [
+        "meat"
+      ],
+      "tags": [
+        "麻辣",
+        "聚餐",
+        "鍋物"
       ]
     },
     {
       "id": 9,
       "name": "日式炸豬排飯",
-      "description": "外酥內嫩的豬排配上白飯，今天的快樂很具體。",
+      "description": "外酥內嫩的豬排配上熱騰騰白飯，快樂很具體。",
       "emoji": "🍛",
       "categories": [
-        "all",
         "rice",
         "treat"
+      ],
+      "price": 210,
+      "minutes": 20,
+      "diet": [
+        "pork"
+      ],
+      "tags": [
+        "炸物",
+        "日式",
+        "酥脆"
       ]
     },
     {
       "id": 10,
       "name": "鍋燒意麵",
-      "description": "熱湯、雞蛋和彈牙意麵，平凡卻很有幸福感。",
+      "description": "熱湯、雞蛋和彈牙意麵，簡單卻很有幸福感。",
       "emoji": "🍜",
       "categories": [
-        "all",
         "comfort",
         "noodle"
+      ],
+      "price": 130,
+      "minutes": 15,
+      "diet": [
+        "seafood"
+      ],
+      "tags": [
+        "台式",
+        "熱湯",
+        "平價"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "蔥油雞肉飯",
+      "description": "鹹香蔥油淋上嫩雞與白飯，快速又滿足。",
+      "emoji": "🍚",
+      "categories": [
+        "rice"
+      ],
+      "price": 110,
+      "minutes": 10,
+      "diet": [
+        "chicken"
+      ],
+      "tags": [
+        "台式",
+        "平價",
+        "快速"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "豆腐蔬菜鍋",
+      "description": "豆腐與多種蔬菜在清爽湯底中煮熟，暖心也清爽。",
+      "emoji": "🥬",
+      "categories": [
+        "comfort",
+        "light"
+      ],
+      "price": 180,
+      "minutes": 25,
+      "diet": [
+        "vegetarian"
+      ],
+      "tags": [
+        "蔬食",
+        "清爽",
+        "鍋物"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "酪梨雞肉三明治",
+      "description": "酪梨、雞肉與全麥吐司，適合想簡單吃的一餐。",
+      "emoji": "🥪",
+      "categories": [
+        "light"
+      ],
+      "price": 150,
+      "minutes": 8,
+      "diet": [
+        "chicken"
+      ],
+      "tags": [
+        "早午餐",
+        "快速",
+        "清爽"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "照燒鮭魚丼",
+      "description": "鹹甜照燒醬搭配香煎鮭魚與白飯，鮮味十足。",
+      "emoji": "🍣",
+      "categories": [
+        "rice",
+        "treat"
+      ],
+      "price": 260,
+      "minutes": 20,
+      "diet": [
+        "seafood"
+      ],
+      "tags": [
+        "日式",
+        "海鮮",
+        "丼飯"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "蒜香蛤蜊義大利麵",
+      "description": "蒜香、蛤蜊鮮味與麵條完美結合，清爽不厚重。",
+      "emoji": "🍝",
+      "categories": [
+        "noodle",
+        "light"
+      ],
+      "price": 200,
+      "minutes": 20,
+      "diet": [
+        "seafood"
+      ],
+      "tags": [
+        "義式",
+        "海鮮",
+        "蒜香"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "酥炸雞排",
+      "description": "外皮酥脆、肉汁飽滿，想吃點罪惡美食就選它。",
+      "emoji": "🍗",
+      "categories": [
+        "treat"
+      ],
+      "price": 100,
+      "minutes": 8,
+      "diet": [
+        "chicken"
+      ],
+      "tags": [
+        "台式",
+        "炸物",
+        "小吃"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "日式蕎麥冷麵",
+      "description": "冰涼蕎麥麵搭配清爽沾醬，炎熱天氣的好選擇。",
+      "emoji": "🥢",
+      "categories": [
+        "light",
+        "noodle"
+      ],
+      "price": 160,
+      "minutes": 12,
+      "diet": [
+        "vegetarian"
+      ],
+      "tags": [
+        "日式",
+        "冷食",
+        "清爽"
+      ]
+    },
+    {
+      "id": 18,
+      "name": "香菇炊飯套餐",
+      "description": "香菇與米飯蒸出自然香氣，搭配小菜剛剛好。",
+      "emoji": "🍚",
+      "categories": [
+        "rice",
+        "light"
+      ],
+      "price": 170,
+      "minutes": 25,
+      "diet": [
+        "vegetarian"
+      ],
+      "tags": [
+        "蔬食",
+        "日式",
+        "清淡"
       ]
     }
   ]
